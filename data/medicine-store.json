@@ -1,0 +1,49 @@
+{
+  "medicines": [
+    {
+      "name": "Pain Reliever Extra Strength (Acetaminophen)",
+      "genericName": "ACETAMINOPHEN",
+      "brandName": "Pain Reliever Extra Strength",
+      "category": "Medicine",
+      "medicineType": "Pain reliever/fever reducer",
+      "className": "Analgesics",
+      "classType": "Starter",
+      "classSource": "Starter",
+      "sku": "NDC-63941-519",
+      "ndc": "63941-519",
+      "rxcui": "",
+      "price": 60,
+      "quantity": 10,
+      "reorderPoint": 10,
+      "shelf": "2",
+      "batchNumber": "70",
+      "expirationDate": "2026-07-09T00:00:00.000Z",
+      "imageUrl": "/medicine-placeholder.svg",
+      "activeIngredient": "Acetaminophen 500 mg",
+      "purpose": "Pain reliever/fever reducer",
+      "use": "Temporarily relieves minor aches and pains and temporarily reduces fever.",
+      "directions": "Follow the current product label.",
+      "storage": "Store at controlled room temperature and avoid high humidity.",
+      "warnings": "Contains acetaminophen. Severe liver damage may occur if more than the labeled dose is taken.",
+      "manufacturer": "Valu Merchandisers Company",
+      "sourceName": "Starter label data",
+      "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0005aafa-08f8-4990-a54d-cc097195708f",
+      "labelUpdated": "20260102",
+      "notes": "note",
+      "id": "aa13b5f3b430046b62b3978d",
+      "stockHistory": [
+        {
+          "id": "fc5953abddcba45b8fe80164",
+          "type": "check-in",
+          "quantity": 10,
+          "previousQuantity": 0,
+          "nextQuantity": 10,
+          "note": "Opening stock",
+          "createdAt": "2026-04-29T08:37:13.463Z"
+        }
+      ],
+      "createdAt": "2026-04-29T08:37:13.463Z",
+      "updatedAt": "2026-04-29T08:37:13.463Z"
+    }
+  ]
+}
